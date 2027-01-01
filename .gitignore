@@ -33,9 +33,6 @@ env/
 **/scripts/
 **/_sort_entries.py
 
-# Local tool caches
-Frank 的英文单词书/tools/.cache/
-
 # OS & temp
 Thumbs.db
 *.tmp
